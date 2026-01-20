@@ -1,0 +1,12 @@
+# binário
+tictactoe
+
+# objetos
+*.o
+
+# editor
+*.swp
+*.swo
+
+# sistema
+.DS_Store
